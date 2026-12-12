@@ -1,0 +1,5 @@
+Video_Time,Student ID,Violation,Risk,Score,Evidence Path
+00:04,Student 1,Phone In Hand,MEDIUM,12,evidence/student1_phone_in_hand_t00m04s.jpg
+00:04,Collaboration (Student 1 & Student 2),Possible Collaboration,HIGH,10,evidence/collaboration_possible_collaboration_t00m04s.jpg
+00:06,Student 1,Looking Away,MEDIUM,14,evidence/student1_looking_away_t00m06s.jpg
+00:06,Student 1,Head Turned,HIGH,16,evidence/student1_head_turned_t00m06s.jpg

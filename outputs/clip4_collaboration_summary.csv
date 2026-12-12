@@ -1,0 +1,4 @@
+Video_Time,Student ID,Violation,Risk,Score,Evidence Path
+00:03,Student 1,Candidate Left Camera / Face Not Visible,LOW,5,evidence/student1_candidate_left_camera___face_not_visible_t00m03s.jpg
+00:04,Collaboration (Student 1 & Student 2),Possible Collaboration,MEDIUM,10,evidence/collaboration_possible_collaboration_t00m04s.jpg
+00:04,Student 2,Head Turned,LOW,2,evidence/student2_head_turned_t00m04s.jpg
